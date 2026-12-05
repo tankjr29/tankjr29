@@ -33,4 +33,4 @@ Mes [write-ups CTF](https://github.com/tankjr29/pico-ctf-writeups) et les autres
 
 ## Parcours
 
-Master 1 en Réseaux Informatiques, Systèmes et Télécommunications à l’Université Félix Houphouët-Boigny (UFHB) · Stage BSS chez ZTE en 2026.
+Licence en Réseaux Informatiques, Systèmes et Télécommunications à l’Université Félix Houphouët-Boigny (UFHB) · Ingénieur BSS chez ZTE de puis Aout 2026.
