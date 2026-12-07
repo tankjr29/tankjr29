@@ -1,6 +1,6 @@
 # Kossivi Jacques Junior Agbenonzan
 
-**Étudiant RIST — Réseaux Informatiques, Sécurité et Télécommunications** · Cybersécurité · Développement · Réseaux · IoT
+**Étudiant en CyberSécurité & Ingenieur BSS** · Cybersécurité · Télécommunications · Réseaux · IoT
 
 Je m’intéresse à la conception, à la supervision et à la sécurisation des infrastructures, ainsi qu’au développement de solutions utiles.
 
